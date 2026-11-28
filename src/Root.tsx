@@ -41,6 +41,7 @@ import { DijitalizMarket, DIJITALIZ_MARKET_FRAMES } from "./reels/dijitaliz-mark
 import { DijitalizMarket3D, DIJITALIZ_MARKET_3D_FRAMES } from "./reels/dijitaliz-market-3d/DijitalizMarket3D";
 import { DijitalizAvmSinematik, DIJITALIZ_AVM_SINEMATIK_FRAMES } from "./reels/dijitaliz-avm-sinematik/DijitalizAvmSinematik";
 import { DijitalizPlanliEskitme, DIJITALIZ_PLANLI_ESKITME_FRAMES } from "./reels/dijitaliz-planli-eskitme/DijitalizPlanliEskitme";
+import { DijitalizCipsPaketi, DIJITALIZ_CIPS_PAKETI_FRAMES } from "./reels/dijitaliz-cips-paketi/DijitalizCipsPaketi";
 import { TestYontem1, TEST_YONTEM1_FRAMES } from "./reels/test-yontem1/TestYontem1";
 
 export const RemotionRoot: React.FC = () => {
@@ -171,6 +172,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="DijitalizMarket3D" component={DijitalizMarket3D} durationInFrames={DIJITALIZ_MARKET_3D_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="DijitalizAvmSinematik" component={DijitalizAvmSinematik} durationInFrames={DIJITALIZ_AVM_SINEMATIK_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="DijitalizPlanliEskitme" component={DijitalizPlanliEskitme} durationInFrames={DIJITALIZ_PLANLI_ESKITME_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="DijitalizCipsPaketi" component={DijitalizCipsPaketi} durationInFrames={DIJITALIZ_CIPS_PAKETI_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="TestYontem1" component={TestYontem1} durationInFrames={TEST_YONTEM1_FRAMES} fps={30} width={1080} height={1920} />
     </>
   );
